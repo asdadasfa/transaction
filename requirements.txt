@@ -1,0 +1,6 @@
+Flask==2.2.5
+requests==2.26.0
+openai==1.35.10
+python-dotenv==1.0.0
+# baidu-aip==2.2.18.0
+# googletrans==4.0.0rc1
